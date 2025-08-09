@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mood History</title>
+</head>
+<body>
+    <h1>Past Moods</h1>
+    <ul>
+        {% for d, m in moods %}
+        <li>{{ d }} - {{ m }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Back</a>
+</body>
+</html>
